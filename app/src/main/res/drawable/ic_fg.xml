@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- قبعة تخرج ذهبية + كتاب بنفسجي + عملة -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp"
+    android:viewportWidth="108" android:viewportHeight="108">
+    <path android:fillColor="#A99BFF" android:pathData="M34,52 L34,66 C34,71 43,76 54,76 C65,76 74,71 74,66 L74,52 L54,62 Z"/>
+    <path android:fillColor="#F5C451" android:pathData="M54,32 L24,47 L54,62 L84,47 Z"/>
+    <path android:strokeColor="#F5C451" android:strokeWidth="3" android:strokeLineCap="round" android:pathData="M80,49 L80,66"/>
+    <path android:fillColor="#F5C451" android:pathData="M80,66 m-4,0 a4,4 0 1,0 8,0 a4,4 0 1,0 -8,0"/>
+</vector>
